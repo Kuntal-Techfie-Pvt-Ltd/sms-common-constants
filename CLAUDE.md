@@ -12,3 +12,8 @@ container instead: `docker exec -w /app/sms-common-constants sms-company /app/no
   (docs/flows/school-onboarding). dist rebuilt in the sms-company container.
 
 2026-10-19: content en/hi `web.fees` — fee reminder + delete-invoice keys (remindButton, remindConfirm, remindDone, remindFailed, remindDaily, deleteInvoice, deleteConfirm, deleted, deleteFailed).
+
+## 2026-12-06 — web.feeMgmt (branch feat/2026-12-06-fee-management, LOCAL)
+en + hi strings for the school Fee Management hub (sms-web). Build: no local typescript on Windows — build inside a
+container that mounts this folder: `docker exec sms-school sh -c 'cd /sms-common-constants && /app/node_modules/.bin/tsc -p tsconfig.json'`,
+then `docker restart sms-company` (serves /content/dictionary).
