@@ -50,6 +50,12 @@ export enum NotificationType {
   // System
   SYSTEM_UPDATE = 'SYSTEM_UPDATE',
   MAINTENANCE = 'MAINTENANCE',
+  ACCOUNT_CREATED = 'ACCOUNT_CREATED',
+
+  // Device approval
+  DEVICE_APPROVAL_REQUESTED = 'DEVICE_APPROVAL_REQUESTED',
+  DEVICE_APPROVED = 'DEVICE_APPROVED',
+  DEVICE_REVOKED = 'DEVICE_REVOKED',
 }
 
 /**
@@ -83,6 +89,8 @@ export enum NotificationChannel {
   PUSH = 'PUSH',
   IN_APP = 'IN_APP',
   WHATSAPP = 'WHATSAPP',
+  /** Internal-only mail — delivered to sms-email's inbox, never the public internet. */
+  INTERNAL_EMAIL = 'INTERNAL_EMAIL',
 }
 
 /**

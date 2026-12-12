@@ -50,18 +50,25 @@ export class HttpExceptionFilter implements ExceptionFilter {
       errorDetails
     );
 
-    // For 401, prefer the exception message (e.g. "Invalid credentials") so login shows the real reason
-    if (status === HttpStatus.UNAUTHORIZED) {
-      const exceptionResponse = exception.getResponse();
-      const exceptionMessage =
-        typeof exceptionResponse === 'object' && (exceptionResponse as any).message
-          ? (exceptionResponse as any).message
-          : exception.message;
-      if (exceptionMessage && exceptionMessage !== 'Unauthorized') {
-        errorResponse.message = exceptionMessage;
-      }
+    // Prefer the exception's own message whenever it carries one distinct from Nest's generic
+    // reason phrase for that status — otherwise any HttpException thrown with a custom body
+    // (e.g. { code: 'SESSION_LIMIT_REACHED', message: 'You already have an active session...' })
+    // gets silently overwritten with the generic catalog message for its HTTP status (e.g. 409
+    // -> "Duplicate entry not allowed."), which is wrong whenever the exception wasn't actually
+    // about a duplicate-key conflict. Previously this only applied to 401.
+    const exceptionResponse = exception.getResponse();
+    const exceptionMessage =
+      typeof exceptionResponse === 'object' && (exceptionResponse as any).message
+        ? (exceptionResponse as any).message
+        : exception.message;
+    const genericReasonPhrases = ['Unauthorized', 'Conflict', 'Bad Request', 'Forbidden', 'Not Found', 'Internal Server Error'];
+    if (exceptionMessage && !genericReasonPhrases.includes(exceptionMessage)) {
+      errorResponse.message = exceptionMessage;
     }
 
+    if (response.headersSent || response.writableEnded || (response as any).destroyed) {
+      return;
+    }
     response.status(status).json(errorResponse);
   }
 
@@ -199,6 +206,20 @@ export class AllExceptionsFilter implements ExceptionFilter {
           this.extractErrorDetails(httpException)
         );
 
+        // Same message-preserving logic as HttpExceptionFilter — this filter is the one
+        // that actually ends up handling HttpExceptions at runtime (its catch-all @Catch()
+        // wins over HttpExceptionFilter's more specific one), so it needs its own copy of
+        // the fix rather than relying on HttpExceptionFilter's to ever run for these.
+        const exceptionResponse = httpException.getResponse();
+        const exceptionMessage =
+          typeof exceptionResponse === 'object' && (exceptionResponse as any).message
+            ? (exceptionResponse as any).message
+            : httpException.message;
+        const genericReasonPhrases = ['Unauthorized', 'Conflict', 'Bad Request', 'Forbidden', 'Not Found', 'Internal Server Error'];
+        if (exceptionMessage && !genericReasonPhrases.includes(exceptionMessage)) {
+          errorResponse.message = exceptionMessage;
+        }
+
         response.status(status).json(errorResponse);
         return;
       } catch (error) {
@@ -250,6 +271,12 @@ export class AllExceptionsFilter implements ExceptionFilter {
       request.method
     );
 
+    // The client may already be gone (aborted request → ERR_STREAM_PREMATURE_CLOSE) or a
+    // response may be half-written. Writing again throws ERR_HTTP_HEADERS_SENT from inside
+    // the filter, which nothing catches — it crashed the whole service process.
+    if (response.headersSent || response.writableEnded || (response as any).destroyed) {
+      return;
+    }
     response.status(HttpStatus.INTERNAL_SERVER_ERROR).json(errorResponse);
   }
 
