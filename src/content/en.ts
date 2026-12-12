@@ -87,6 +87,37 @@ export const UI_CONTENT_EN: UiContentDictionary = {
     "feeMgmt": {
       "title": "Fee Management",
       "subtitle": "Fee heads, discounts, late fees, collection with receipts, approvals and reports for the selected session.",
+      "reverse": {
+        "button": "Cancel / refund",
+        "title": "Cancel or refund this receipt",
+        "kindCancel": "Cancel receipt",
+        "kindCancelHelp": "It was entered by mistake. Everything on it is reversed.",
+        "kindRefund": "Refund money",
+        "kindRefundHelp": "Money is handed back — all of it or part of it.",
+        "reason": "Reason",
+        "needReason": "Please write the reason",
+        "needAmount": "Enter an amount to refund",
+        "amounts": "Amount to refund on each line",
+        "upTo": "up to",
+        "doCancel": "Cancel receipt",
+        "doRefund": "Refund",
+        "confirmCancel": "Cancel this receipt? The dues it paid will open again.",
+        "confirmRefund": "Refund this money? The dues it paid will open again.",
+        "cancelled": "Receipt cancelled",
+        "refunded": "Refund recorded",
+        "cancelVoucher": "Cancellation voucher",
+        "refundVoucher": "Refund voucher",
+        "reverses": "for receipt",
+        "cancelledLine": "Cancelled",
+        "refundedLine": "Refunded",
+        "reversedTag": "reversed",
+        "note": "Nothing is deleted. A voucher is made, the dues open again, the student and parents are told, and it is recorded in the audit trail.",
+        "status": {
+          "CANCELLED": "This receipt was cancelled",
+          "REFUNDED": "This receipt was refunded",
+          "PARTLY_REVERSED": "Part of this receipt was refunded"
+        }
+      },
       "parts": {
         "structure": "1. Fee Structure",
         "structureDesc": "Fee Heads / Sub-Heads, Schedules, Class Applicability & Discounts",
@@ -328,6 +359,7 @@ export const UI_CONTENT_EN: UiContentDictionary = {
         "waiveRules": "none for: {{list}}"
       },
       "dues": {
+        "notifyFamilies": "Tell students and parents when new dues are raised",
         "title": "Raise dues",
         "help": "Creates one invoice per student, fee head and period. Students who already have that invoice are skipped, so you can run it again safely.",
         "heads": "Fee heads",
