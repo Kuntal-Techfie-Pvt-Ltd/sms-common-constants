@@ -64,7 +64,21 @@ export const UI_CONTENT_HI: UiContentDictionary = {
           "uploading": "अपलोड हो रहा है…",
           "needsApproval": "अनुमोदन के बाद आपका अपलोड दिखेगा।",
           "allSessions": "सभी सत्र",
-          "noteLabel": "टिप्पणी (वैकल्पिक)"
+          "noteLabel": "टिप्पणी (वैकल्पिक)",
+          "sourceLabel": "यह कहाँ से आया",
+          "sourceAll": "सभी स्रोत",
+          "sync": "फ़ाइलें सिंक करें",
+          "syncHint": "स्कूल की वे सभी संग्रहीत फ़ाइलें जोड़ें जो अभी दिख नहीं रहीं",
+          "syncDone": "{{added}} नई / {{total}} फ़ाइलें जाँची गईं",
+          "srcGALLERY": "गैलरी",
+          "srcPROFILE": "प्रोफ़ाइल चित्र",
+          "srcHOMEWORK": "गृहकार्य",
+          "srcSUBMISSION": "छात्र जमा कार्य",
+          "srcCLASS_CONTENT": "कक्षा सामग्री",
+          "srcEXAM": "परीक्षाएँ",
+          "srcEVENT": "कार्यक्रम",
+          "srcPEOPLE_DOCS": "लोगों के दस्तावेज़",
+          "srcOTHER": "अन्य"
     },
     "feeMgmt": {
       "title": "शुल्क प्रबंधन",

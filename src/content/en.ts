@@ -64,7 +64,21 @@ export const UI_CONTENT_EN: UiContentDictionary = {
           "uploading": "Uploading…",
           "needsApproval": "Your upload will be visible after approval.",
           "allSessions": "All sessions",
-          "noteLabel": "Note (optional)"
+          "noteLabel": "Note (optional)",
+          "sourceLabel": "Where it came from",
+          "sourceAll": "All sources",
+          "sync": "Sync files",
+          "syncHint": "Add every stored file of the school that is not shown yet",
+          "syncDone": "{{added}} new / {{total}} files checked",
+          "srcGALLERY": "Gallery",
+          "srcPROFILE": "Profile pictures",
+          "srcHOMEWORK": "Homework",
+          "srcSUBMISSION": "Student submissions",
+          "srcCLASS_CONTENT": "Class content",
+          "srcEXAM": "Exams",
+          "srcEVENT": "Events",
+          "srcPEOPLE_DOCS": "People documents",
+          "srcOTHER": "Other"
     },
     "feeMgmt": {
       "title": "Fee Management",
