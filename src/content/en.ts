@@ -69,12 +69,29 @@ export const UI_CONTENT_EN: UiContentDictionary = {
     "feeMgmt": {
       "title": "Fee Management",
       "subtitle": "Fee heads, discounts, late fees, collection with receipts, approvals and reports for the selected session.",
+      "parts": {
+        "structure": "1. Fee Structure",
+        "structureDesc": "Academic & Facility Groups, Heads / Sub-Heads, Schedules, Class Applicability & Discounts",
+        "collection": "2. Fee Collection",
+        "collectionDesc": "Monthly / Quarterly / Half-Yearly / Annual Cycles, Raise Dues, Counter Collection, Approvals & Reports"
+      },
+      "structure": {
+        "title": "Fee Structure — Academic & Facility Fee Groups, Heads & Sub-Heads",
+        "help": "Organize fees as Fee Group → Fee Head → Sub-Head across Academic Fees (Class, Tuition, Exam...) and Facility Fees (Hostel, Transport, Mess...). Set when each fee applies and which students or classes pay it."
+      },
+      "groups": {
+        "group": "Fee Group",
+        "add": "Add Fee Group",
+        "seedStarter": "Add Starter Groups"
+      },
       "tabs": {
         "overview": "Overview",
-        "collect": "Collect",
+        "collect": "Collect Fees",
         "heads": "Fee Heads",
+        "structureHeads": "Groups & Heads",
         "rules": "Discounts & Late Fees",
         "dues": "Raise Dues",
+        "duesSchedule": "Collection Cycle & Dues",
         "approvals": "Approvals",
         "bulk": "Bulk Upload",
         "reports": "Reports",
