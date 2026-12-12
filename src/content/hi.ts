@@ -78,7 +78,11 @@ export const UI_CONTENT_HI: UiContentDictionary = {
           "srcEXAM": "परीक्षाएँ",
           "srcEVENT": "कार्यक्रम",
           "srcPEOPLE_DOCS": "लोगों के दस्तावेज़",
-          "srcOTHER": "अन्य"
+          "srcOTHER": "अन्य",
+          "pickFromGallery": "गैलरी से चुनें",
+          "pickTitle": "गैलरी से चुनें",
+          "pickConfirm": "चुने हुए का उपयोग करें",
+          "pickNone": "इस प्रकार का कुछ भी गैलरी में अभी नहीं है"
     },
     "feeMgmt": {
       "title": "शुल्क प्रबंधन",
