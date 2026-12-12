@@ -89,7 +89,7 @@ export const UI_CONTENT_HI: UiContentDictionary = {
       "subtitle": "चुने गए सत्र के लिए शुल्क मद, छूट, विलंब शुल्क, रसीद के साथ वसूली, स्वीकृति और रिपोर्ट।",
       "parts": {
         "structure": "1. शुल्क संरचना",
-        "structureDesc": "शैक्षणिक एवं सुविधा समूह, मद / उप-मद, लागू समय-सारणी, कक्षा पात्रता और छूट",
+        "structureDesc": "शुल्क मद / उप-मद, लागू समय-सारणी, कक्षा-वार लागू होना एवं छूट",
         "collection": "2. शुल्क वसूली",
         "collectionDesc": "मासिक / त्रैमासिक / अर्धवार्षिक / वार्षिक चक्र, देय निर्माण, काउंटर वसूली, स्वीकृति और रिपोर्ट"
       },
@@ -106,7 +106,7 @@ export const UI_CONTENT_HI: UiContentDictionary = {
         "overview": "सारांश",
         "collect": "शुल्क वसूली",
         "heads": "शुल्क मद",
-        "structureHeads": "समूह और मद",
+        "structureHeads": "शुल्क मद",
         "rules": "छूट और विलंब शुल्क",
         "dues": "देय बनाएँ",
         "duesSchedule": "वसूली चक्र और देय",

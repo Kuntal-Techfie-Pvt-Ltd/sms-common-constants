@@ -89,7 +89,7 @@ export const UI_CONTENT_EN: UiContentDictionary = {
       "subtitle": "Fee heads, discounts, late fees, collection with receipts, approvals and reports for the selected session.",
       "parts": {
         "structure": "1. Fee Structure",
-        "structureDesc": "Academic & Facility Groups, Heads / Sub-Heads, Schedules, Class Applicability & Discounts",
+        "structureDesc": "Fee Heads / Sub-Heads, Schedules, Class Applicability & Discounts",
         "collection": "2. Fee Collection",
         "collectionDesc": "Monthly / Quarterly / Half-Yearly / Annual Cycles, Raise Dues, Counter Collection, Approvals & Reports"
       },
@@ -106,7 +106,7 @@ export const UI_CONTENT_EN: UiContentDictionary = {
         "overview": "Overview",
         "collect": "Collect Fees",
         "heads": "Fee Heads",
-        "structureHeads": "Groups & Heads",
+        "structureHeads": "Fee Heads",
         "rules": "Discounts & Late Fees",
         "dues": "Raise Dues",
         "duesSchedule": "Collection Cycle & Dues",
