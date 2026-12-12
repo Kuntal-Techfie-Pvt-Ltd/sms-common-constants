@@ -88,6 +88,10 @@ export const UI_CONTENT_EN: UiContentDictionary = {
       "title": "Fee Management",
       "subtitle": "Fee heads, discounts, late fees, collection with receipts, approvals and reports for the selected session.",
       "reverse": {
+        "requested": "Request sent to the school admin for approval",
+        "requestButton": "Ask to cancel / refund",
+        "requestTitle": "Ask the school admin to cancel or refund this receipt",
+        "sendRequest": "Send request",
         "button": "Cancel / refund",
         "title": "Cancel or refund this receipt",
         "kindCancel": "Cancel receipt",
@@ -215,6 +219,8 @@ export const UI_CONTENT_EN: UiContentDictionary = {
         "ONLINE_EMI": "EMI"
       },
       "adjType": {
+        "RECEIPT_CANCEL": "Cancel receipt",
+        "RECEIPT_REFUND": "Refund",
         "DISCOUNT": "Discount",
         "FINE_WAIVER": "Waive late fee",
         "AMOUNT_OVERRIDE": "Change amount",
@@ -397,6 +403,14 @@ export const UI_CONTENT_EN: UiContentDictionary = {
         "totalFine": "Total late fees"
       },
       "collect": {
+        "familyTitle": "Brothers and sisters — pay together",
+        "familyHelp": "Add a brother or sister to take their dues in the same payment. Each child still gets their own receipt.",
+        "hideSibling": "Remove",
+        "addSibling": "Add dues",
+        "noOpen": "Nothing is due.",
+        "familyPart": "including brothers / sisters",
+        "collectFamily": "Collect for the family",
+        "familyDone": "Family payment collected",
         "noAccess": "Fee collection is for accounts and office staff, and class teachers for their own class.",
         "ownClassOnly": "You can collect fees for your own class only: {{list}}",
         "findStudent": "Find student",
@@ -439,6 +453,14 @@ export const UI_CONTENT_EN: UiContentDictionary = {
         "adjSent": "Sent to the school admin for approval"
       },
       "approvals": {
+        "search": "Search student, invoice, receipt, reason…",
+        "allTypes": "All kinds of request",
+        "approveSelected": "Approve selected",
+        "rejectSelected": "Reject selected",
+        "approvedWord": "approved",
+        "rejectedWord": "rejected",
+        "receiptWord": "Receipt",
+        "bulkHelp": "The same note is saved on every selected request. Each one is checked and applied on its own, so one that cannot be applied does not stop the others.",
         "title": "Fee change approvals",
         "helpAdmin": "Approve or reject manual changes asked for by staff. Every decision is recorded.",
         "helpStaff": "Changes you asked for. Only the school admin can approve them.",
