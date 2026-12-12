@@ -78,7 +78,11 @@ export const UI_CONTENT_EN: UiContentDictionary = {
           "srcEXAM": "Exams",
           "srcEVENT": "Events",
           "srcPEOPLE_DOCS": "People documents",
-          "srcOTHER": "Other"
+          "srcOTHER": "Other",
+          "pickFromGallery": "Choose from Gallery",
+          "pickTitle": "Choose from Gallery",
+          "pickConfirm": "Use selected",
+          "pickNone": "Nothing in the Gallery for this type yet"
     },
     "feeMgmt": {
       "title": "Fee Management",
