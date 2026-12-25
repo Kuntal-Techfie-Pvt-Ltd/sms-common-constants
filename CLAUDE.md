@@ -17,3 +17,6 @@ container instead: `docker exec -w /app/sms-common-constants sms-company /app/no
 en + hi strings for the school Fee Management hub (sms-web). Build: no local typescript on Windows — build inside a
 container that mounts this folder: `docker exec sms-school sh -c 'cd /sms-common-constants && /app/node_modules/.bin/tsc -p tsconfig.json'`,
 then `docker restart sms-company` (serves /content/dictionary).
+
+## 2026-12-24 — Queries & Suggestions (branch feat/2026-12-24-suggestions, NOT committed or pushed)
+`content/en.ts` + `hi.ts`: `web.suggestions` (web page texts). The apps keep their own strings.
