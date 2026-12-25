@@ -12,6 +12,81 @@ import { UiContentDictionary } from './content.types';
 
 export const UI_CONTENT_HI: UiContentDictionary = {
   "web": {
+    "helpCenter": {
+      "title": "सहायता केंद्र",
+      "search": "खोजें: गृहकार्य, विद्यार्थी जोड़ें, फ़ीस…",
+      "searchLabel": "सहायता खोजें",
+      "openScreen": "खोलें",
+      "noResult": "कुछ नहीं मिला। कोई दूसरा शब्द आज़माएँ।",
+      "notFound": "जवाब नहीं मिला? Skoorrerr टीम से पूछें।",
+      "ask": "टीम से पूछें",
+      "message": "आपको किस काम में मदद चाहिए, लिखें",
+      "subject": "विषय",
+      "subjectNeeded": "विषय लिखें।",
+      "attach": "फ़ाइल जोड़ें",
+      "removeFile": "फ़ाइल हटाएँ",
+      "fileTooBig": "हर फ़ाइल अधिकतम 10 MB की हो सकती है।",
+      "fileFailed": "फ़ाइल नहीं खुल सकी।",
+      "send": "भेजें",
+      "sent": "Skoorrerr टीम को भेज दिया गया।",
+      "back": "वापस",
+      "close": "अनुरोध बंद करें",
+      "reopen": "फिर से खोलें",
+      "newRequest": "नया अनुरोध",
+      "noRequests": "अभी कोई अनुरोध नहीं है।",
+      "statusLabel": "स्थिति",
+      "status": {
+        "OPEN": "टीम के जवाब की प्रतीक्षा",
+        "ANSWERED": "जवाब मिल गया",
+        "CLOSED": "बंद"
+      },
+      "tabs": {
+        "search": "सहायता खोजें",
+        "mine": "मेरे अनुरोध",
+        "team": "स्कूलों के अनुरोध",
+        "manage": "लेख संपादित करें"
+      },
+      "category": {
+        "all": "सभी",
+        "getting_started": "शुरुआत",
+        "account": "मेरा खाता",
+        "people": "विद्यार्थी, शिक्षक और स्टाफ़",
+        "academics": "पढ़ाई",
+        "attendance": "उपस्थिति",
+        "homework": "गृहकार्य",
+        "exams": "परीक्षा और टेस्ट",
+        "fees": "फ़ीस",
+        "communication": "संचार"
+      },
+      "audience": {
+        "all": "सभी",
+        "company": "कंपनी",
+        "school_admin": "स्कूल एडमिन",
+        "principal": "प्रिंसिपल",
+        "operation": "ऑपरेशंस",
+        "teacher": "शिक्षक",
+        "staff": "स्टाफ़",
+        "student": "विद्यार्थी",
+        "parent": "अभिभावक"
+      },
+      "editor": {
+        "audiences": "कौन देखेगा",
+        "category": "विषय",
+        "title": "सवाल",
+        "body": "जवाब",
+        "keywords": "खोज के शब्द (English, हिन्दी, Hinglish)",
+        "route": "खुलने वाली स्क्रीन, जैसे /school/homework",
+        "published": "प्रकाशित",
+        "save": "सेव करें",
+        "saved": "सेव हो गया।",
+        "new": "नया लेख",
+        "draft": "ड्राफ़्ट",
+        "edit": "संपादित करें",
+        "delete": "हटाएँ",
+        "confirmDelete": "यह लेख हटाएँ?",
+        "deleted": "हटा दिया गया।"
+      }
+    },
     "suggestions": {
       "tab": "सुझाव",
       "query": "प्रश्न",
