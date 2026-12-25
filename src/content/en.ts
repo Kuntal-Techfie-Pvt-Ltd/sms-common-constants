@@ -12,6 +12,81 @@ import { UiContentDictionary } from './content.types';
 
 export const UI_CONTENT_EN: UiContentDictionary = {
   "web": {
+    "helpCenter": {
+      "title": "Help Center",
+      "search": "Search: homework, add student, fees…",
+      "searchLabel": "Search help",
+      "openScreen": "Open",
+      "noResult": "Nothing found. Try another word.",
+      "notFound": "Did not find your answer? Ask the Skoorrerr team.",
+      "ask": "Ask the team",
+      "message": "Write what you need help with",
+      "subject": "Subject",
+      "subjectNeeded": "Write a subject.",
+      "attach": "Attach a file",
+      "removeFile": "Remove file",
+      "fileTooBig": "Each file can be 10 MB at most.",
+      "fileFailed": "Could not open the file.",
+      "send": "Send",
+      "sent": "Sent to the Skoorrerr team.",
+      "back": "Back",
+      "close": "Close request",
+      "reopen": "Open again",
+      "newRequest": "New request",
+      "noRequests": "No requests yet.",
+      "statusLabel": "Status",
+      "status": {
+        "OPEN": "Waiting for the team",
+        "ANSWERED": "Answered",
+        "CLOSED": "Closed"
+      },
+      "tabs": {
+        "search": "Find help",
+        "mine": "My requests",
+        "team": "School requests",
+        "manage": "Edit articles"
+      },
+      "category": {
+        "all": "All",
+        "getting_started": "Getting started",
+        "account": "My account",
+        "people": "Students, teachers and staff",
+        "academics": "Academics",
+        "attendance": "Attendance",
+        "homework": "Homework",
+        "exams": "Exams and tests",
+        "fees": "Fees",
+        "communication": "Communication"
+      },
+      "audience": {
+        "all": "Everyone",
+        "company": "Company",
+        "school_admin": "School admin",
+        "principal": "Principal",
+        "operation": "Operations",
+        "teacher": "Teacher",
+        "staff": "Staff",
+        "student": "Student",
+        "parent": "Parent"
+      },
+      "editor": {
+        "audiences": "Who sees it",
+        "category": "Topic",
+        "title": "Question",
+        "body": "Answer",
+        "keywords": "Search words (English, Hindi, Hinglish)",
+        "route": "Screen to open, e.g. /school/homework",
+        "published": "Published",
+        "save": "Save",
+        "saved": "Saved.",
+        "new": "New article",
+        "draft": "Draft",
+        "edit": "Edit",
+        "delete": "Delete",
+        "confirmDelete": "Delete this article?",
+        "deleted": "Deleted."
+      }
+    },
     "suggestions": {
       "tab": "Suggestions",
       "query": "Query",

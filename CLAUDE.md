@@ -20,3 +20,6 @@ then `docker restart sms-company` (serves /content/dictionary).
 
 ## 2026-12-24 — Queries & Suggestions (branch feat/2026-12-24-suggestions, NOT committed or pushed)
 `content/en.ts` + `hi.ts`: `web.suggestions` (web page texts). The apps keep their own strings.
+
+## 2026-12-25 — Help Center strings (branch feat/2026-12-25-help; PR to dev, 2026-12-25)
+`web.helpCenter` added to `src/content/en.ts` and `hi.ts`. Merge before the next sms-company image build so the dictionary serves it.
